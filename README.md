@@ -13,7 +13,7 @@ the same roster, modes, feel, timing and graphics, with the original SNES assets
 - **Hardware targets:** SD2SNES / FXPak Pro and MiSTer; developed and tested in Mesen 2.
 - **Distributed as a BPS patch only.** No ROMs are included; you need your own clean US ROM.
 
-Also by RichPimp: [*Super Street Fighter II* Arcade Restoration](https://github.com/R1chP1mp/ssf2-snes-release).
+Also by RichPimp: [*Street Fighter II* Arcade Restoration](https://github.com/R1chP1mp/sf2-snes-release) · [*Super Street Fighter II* Arcade Restoration](https://github.com/R1chP1mp/ssf2-snes-release).
 
 ---
 
