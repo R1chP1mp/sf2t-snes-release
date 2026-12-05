@@ -1,0 +1,63 @@
+STREET FIGHTER II TURBO - ARCADE RESTORATION
+Release notes: every change in every release, newest first
+==========================================================================
+
+Both editions (standard and MSU-1) get every change unless a line says
+otherwise. Downloads: https://github.com/R1chP1mp/sf2t-snes-release
+
+
+v1.1 (build 021)
+--------------------------------------------------------------------------
+  Music
+  * Seamless heavy-damage music: the stage theme plays on while the
+    arcade's heavy-damage song loads, so there is no pause in the fight
+    and no silence at the switch. Standard edition.
+
+  Bug fixes
+  * The title read STREET FIGHTERII, with no space, on the power-on
+    screen and in both staff rolls. It now reads STREET FIGHTER II.
+
+  The MSU-1 music tracks are the same as in v1.0.
+
+
+v1.0 (build 017) - first public release
+--------------------------------------------------------------------------
+  Game modes
+  * Star speeds in Normal (Champion) mode: on the NORMAL line press
+    left/right for 0-4 stars, paced as Turbo mode. Defaults to 0, so
+    Normal plays exactly like the original unless you pick stars.
+
+  Ryu's stage
+  * SSF2's sky: drifting clouds and a crescent moon, recoloured to SF2
+    Turbo's palette, with SSF2's vertical parallax in jumps.
+  * The castle stands where SSF2 puts it, in front of the clouds.
+
+  Presentation
+  * Arcade attract intro: the street-scene fight before the title, with
+    the arcade's intro music lead-in. Start skips it.
+  * Arcade Restoration credit on the opening screen and at the end of
+    both staff rolls.
+
+  Animation
+  * SSF2 walk-back animations for Ryu, Ken, Blanka, Guile, Chun-Li,
+    Zangief and Dhalsim; Balrog walks back as in the arcade.
+  * Zangief: drop kick lands with a handstand and dive, and his body
+    press has SSF2's windup, as in the arcade.
+
+  Music
+  * Heavy-damage music: when a fighter drops to a third of their health,
+    the stage theme switches to the arcade's faster "pinch" song (all 12
+    stages).
+  * OPTION MODE > MUSIC: ARCADE (default, heavy-damage songs) or NORMAL
+    (the original SNES speed-up). Standard edition only.
+  * The heavy-damage songs are in the music test as "H" entries.
+  * MSU-1 edition: CD-quality arcade music through MSU-1 (45 tracks),
+    with arcade behaviour. Sound effects and voices still come from the
+    SNES sound chip.
+
+  Bug fixes (vs. the original SNES release)
+  * Ryu's ending: the first page showed only the first line of each
+    paragraph. The whole text now appears.
+  * Normal mode had no speed setting.
+  * Heavy damage only sped up the theme instead of playing the arcade's
+    heavy-damage songs.
