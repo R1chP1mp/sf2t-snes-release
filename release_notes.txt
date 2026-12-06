@@ -6,6 +6,16 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/sf2t-snes-release
 
 
+v1.2 (build 023)
+--------------------------------------------------------------------------
+  Graphics
+  * Attract intro: the blond fighter's face in the pose held after the
+    punch lands now matches the wind-up's (it had older eyes).
+  * Blanka's walk-back animation: one frame touched up (6 pixels).
+
+  The MSU-1 music tracks are the same as in v1.1.
+
+
 v1.1 (build 021)
 --------------------------------------------------------------------------
   Music
